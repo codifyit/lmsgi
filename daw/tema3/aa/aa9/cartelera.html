@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cine del barrio</title>
+  </head>
+  <body>
+    <h1 id="titulo">Cartelera</h1>
+    <h2>Avisos</h2>
+    <ul id="avisos">
+      <li>Mantenimiento en la sala 2</li>
+      <li>Horario de verano</li>
+    </ul>
+    <h2>Películas</h2>
+    <ul id="cartelera">
+      <li class="pelicula" data-sala="1" data-hora="17:00" data-estado="activa">
+        El faro del norte
+      </li>
+      <li
+        class="pelicula"
+        data-sala="2"
+        data-hora="18:30"
+        data-estado="cancelada"
+      >
+        Robots en la ciudad
+      </li>
+      <li class="pelicula" data-sala="1" data-hora="20:00" data-estado="activa">
+        La última ola
+      </li>
+      <li
+        class="pelicula"
+        data-sala="3"
+        data-hora="19:00"
+        data-estado="cancelada"
+      >
+        Misión Antártida
+      </li>
+      <li class="pelicula" data-sala="3" data-hora="22:00" data-estado="activa">
+        Noche de tormenta
+      </li>
+    </ul>
+    <p id="resumen"></p>
+    <script src="cartelera.js"></script>
+  </body>
+</html>
