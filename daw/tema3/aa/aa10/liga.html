@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Liga del instituto</title>
+    <style>
+      .lider {
+        background-color: gold;
+        font-weight: bold;
+      }
+      .descenso {
+        background-color: #f8d7da;
+      }
+      .oculto {
+        display: none;
+      }
+      .modo-oscuro {
+        background-color: #222222;
+        color: white;
+      }
+      .modo-claro {
+        background-color: white;
+        color: black;
+      }
+    </style>
+  </head>
+  <body>
+    <h1 id="titulo">Liga de fútbol sala</h1>
+
+    <fieldset>
+      <legend>Elige el tema</legend>
+
+      <div>
+        <input
+          type="radio"
+          id="oscuro"
+          name="tema"
+          value="oscuro"
+          onclick="cambiarTema('modo-oscuro')"
+        />
+        <label for="oscuro">Oscuro</label>
+      </div>
+
+      <div>
+        <input
+          type="radio"
+          id="claro"
+          name="tema"
+          value="claro"
+          checked
+          onclick="cambiarTema('modo-claro')"
+        />
+        <label for="claro">Claro</label>
+      </div>
+    </fieldset>
+
+    <table id="clasificacion">
+      <thead>
+        <tr>
+          <th>Equipo</th>
+          <th>Puntos</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="nombre">Tigres</td>
+          <td class="puntos">24</td>
+        </tr>
+        <tr>
+          <td class="nombre">Halcones</td>
+          <td class="puntos">21</td>
+        </tr>
+        <tr>
+          <td class="nombre">Linces</td>
+          <td class="puntos">15</td>
+        </tr>
+        <tr>
+          <td class="nombre">Lobos</td>
+          <td class="puntos">12</td>
+        </tr>
+        <tr>
+          <td class="nombre">Osos</td>
+          <td class="puntos">8</td>
+        </tr>
+        <tr>
+          <td class="nombre">Zorros</td>
+          <td class="puntos">5</td>
+        </tr>
+      </tbody>
+    </table>
+    <p id="resumen"></p>
+    <script src="liga_sol.js"></script>
+  </body>
+</html>
